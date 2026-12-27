@@ -12,7 +12,7 @@ type HttpRequest = {
 const pages = [
   {
     path: "/",
-    title: `${person.name} — ${person.role}`,
+    title: `${person.name} - Software Engineer`,
     description: `${person.name}, a software development student at the University of Malta. Explore his web applications and Python data analysis projects.`,
     image: "/social/portfolio.png",
     imageAlt: "Arbis Murati’s software development portfolio alongside an Internship Tracker preview",

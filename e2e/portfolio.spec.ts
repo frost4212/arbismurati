@@ -3,7 +3,7 @@ import axe from "axe-core";
 
 test("navigates from the introduction to project and contact details", async ({ page }) => {
   await page.goto("/");
-  await expect(page).toHaveTitle("Arbis Murati — Software development student");
+  await expect(page).toHaveTitle("Arbis Murati - Software Engineer");
   const nav = page.getByRole("navigation", { name: "Primary navigation" });
   await expect(nav).toBeVisible();
   await expect(nav.getByRole("link")).toHaveText(["Work", "About", "Contact"]);
