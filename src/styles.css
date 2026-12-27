@@ -431,6 +431,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 .contact { background: var(--dark); color: var(--white); text-align: center; }
 .contact-layout { display: grid; justify-items: center; gap: 1.35rem; }
+.contact-copy p { margin: .9rem auto 0; max-width: 36ch; color: var(--dark-muted); font-size: 1.15rem; line-height: 1.45; }
 .contact-links { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .4rem 1.55rem; min-width: 0; }
 .contact-email {
   padding: .45rem 1.1rem;
