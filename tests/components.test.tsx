@@ -9,7 +9,7 @@ describe("portfolio page", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: "Arbis Murati" }),
     ).toBeVisible();
-    expect(screen.getByText("Software development student")).toBeVisible();
+    expect(screen.getByText("Software Development Student")).toBeVisible();
     expect(
       screen.getByRole("heading", { name: "Internship Tracker" }),
     ).toBeVisible();

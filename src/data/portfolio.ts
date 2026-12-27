@@ -20,13 +20,13 @@ export type ToolkitGroup = {
 
 export const person = {
   name: "Arbis Murati",
-  role: "Software development student",
+  role: "Software Development Student",
   profileUrl: "https://github.com/frost4212",
   githubUsername: "frost4212",
   email: "arbismurati018@gmail.com",
   internshipSeason: "Summer 2027",
   introduction:
-    "I build web apps and Python tools for finding opportunities, organising information, and making sense of data.",
+    "I study software development at the University of Malta. I enjoy figuring out how a system works and how to make it easier to maintain.",
 } as const;
 
 export const projects: readonly Project[] = [

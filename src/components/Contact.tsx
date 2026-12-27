@@ -9,10 +9,7 @@ export function Contact({ person }: { person: typeof profile }) {
       data-section-label="Contact"
     >
       <div className="container contact-layout">
-        <div className="contact-copy">
-          <h2 id="contact-title">Get in touch</h2>
-          <p>I’m looking for a software development internship in {person.internshipSeason.toLowerCase()}.</p>
-        </div>
+        <h2 id="contact-title">Get in touch</h2>
         <div className="contact-links">
           <a className="contact-email text-link" href={`mailto:${person.email}`}>{person.email}</a>
           <a className="text-link" href={person.profileUrl}>GitHub / {person.githubUsername}</a>

@@ -5,7 +5,7 @@ describe("portfolio content", () => {
   it("identifies Arbis without fictional personal details", () => {
     expect(person).toMatchObject({
       name: "Arbis Murati",
-      role: "Software development student",
+      role: "Software Development Student",
       profileUrl: "https://github.com/frost4212",
       internshipSeason: "Summer 2027",
     });
